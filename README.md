@@ -12,7 +12,7 @@ Built using Python and Streamlit, the application combines rule-based text analy
 
 Experience GulfAssist AI here:
 
-**[🚀 Launch GulfAssist AI](https://gulfassistai-2wtwbsxm4y2g9cesv2sdzd.streamlit.app/)**
+**[🚀 Launch GulfAssist AI](https://gulfassistai-2wtwbsxm4y2gc9esv2sdzd.streamlit.app/)**
 
 The application is deployed using Streamlit Community Cloud.
 

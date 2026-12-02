@@ -171,3 +171,25 @@ GitHub: https://github.com/RadhaRani07
 ⭐ If you find this project interesting, consider giving it a star!
 
 **GulfAssist AI — Smarter Customer Support for the UAE.** 🇦🇪
+
+
+## 🌐 Live Demo
+
+Try GulfAssist AI here:
+
+[🚀 Launch GulfAssist AI](https://gulfassistai-2wtwbsxm4y2g9cesv2sdzd.streamlit.app/)
+
+## 📸 Project Screenshots
+
+The following screenshots showcase the main features and interface of GulfAssist AI.
+
+| Screenshot 1 | Screenshot 2 |
+|---|---|
+| <img src="screenshots/screenshot-01.png" width="400"> | <img src="screenshots/screenshot-02.png" width="400"> |
+| <img src="screenshots/screenshot-03.png" width="400"> | <img src="screenshots/screenshot-04.png" width="400"> |
+| <img src="screenshots/screenshot-05.png" width="400"> | <img src="screenshots/screenshot-06.png" width="400"> |
+| <img src="screenshots/screenshot-07.png" width="400"> | <img src="screenshots/screenshot-08.png" width="400"> |
+| <img src="screenshots/screenshot-09.png" width="400"> | <img src="screenshots/screenshot-10.png" width="400"> |
+| <img src="screenshots/screenshot-11.png" width="400"> | <img src="screenshots/screenshot-12.png" width="400"> |
+| <img src="screenshots/screenshot-13.png" width="400"> | |
+
